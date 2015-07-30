@@ -1,5 +1,5 @@
 Welcome to the Test wiki!
-## ## 一、使用ps查看进程的资源占用
+##一、使用ps查看进程的资源占用
 ps -aux
 查看进程信息时，第三列就是CPU占用。
 
@@ -46,19 +46,19 @@ Mem:  12195072k total, 11826604k used,   368468k free,   663276k buffers
 ## 三、编程实现
 现在可以通过程序将cpu使用率、内存使用情况保存到文件中
 test.cpp
+vi test.cpp
 
-[cpp] view plaincopyprint?
-#include    
-#include    
-#include    
-int main()  
-{  
-system("top -n 1 |grep Cpu | cut -d \",\" -f 1 | cut -d \":\" -f 2 >cpu.txt");  
-system("top -n 1 |grep Cpu | cut -d \",\" -f 2 >>cpu.txt");  
-system("top -n 1 |grep Mem | cut -d \",\" -f 1 | cut -d \":\" -f 2 >>cpu.txt");  
-system("top -n 1 |grep Mem | cut -d \",\" -f 2 >>cpu.txt");  
-return 0;  
-}  
+`#include`
+`#include`
+`#include`
+`int main()  `
+`{  `
+`system("top -n 1 |grep Cpu | cut -d \",\" -f 1 | cut -d \":\" -f 2 >cpu.txt");  `
+`system("top -n 1 |grep Cpu | cut -d \",\" -f 2 >>cpu.txt");  `
+`system("top -n 1 |grep Mem | cut -d \",\" -f 1 | cut -d \":\" -f 2 >>cpu.txt");  `
+`system("top -n 1 |grep Mem | cut -d \",\" -f 2 >>cpu.txt");  `
+`return 0;  `
+`}  `
 编译、运行：
 g++ test.cpp
 ## 四、硬盘使用率编程实现
